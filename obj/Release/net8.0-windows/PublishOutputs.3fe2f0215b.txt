@@ -1,0 +1,8 @@
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\CompanyProductsApi.exe
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\CompanyProductsApi.dll
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\CompanyProductsApi.deps.json
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\CompanyProductsApi.runtimeconfig.json
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\CompanyProductsApi.pdb
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\System.Net.Http.Formatting.dll
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\Newtonsoft.Json.dll
+C:\Users\beshoy\source\repos\CompanyProductsApi\out\Newtonsoft.Json.Bson.dll
